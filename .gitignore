@@ -1,0 +1,23 @@
+# Node.js
+node_modules/
+
+# IDE Files
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+.env
+
+# Build Directories
+/build/
+/dist/
+
+# Log Files
+*.log
